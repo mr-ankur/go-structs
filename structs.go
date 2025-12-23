@@ -28,10 +28,10 @@ func main() {
 
 	// ... do something awesome with the gathered data!
 
-	outputUserDetails(appUser)
+	outputUserDetails(&appUser)
 }
 
-func outputUserDetails(u user) {
+func outputUserDetails(u *user) {
 	fmt.Println(u.firstName, u.lastName, u.birthDate)
 }
 

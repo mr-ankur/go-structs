@@ -13,17 +13,26 @@ type user struct {
 }
 
 func main() {
-	firstName := getUserData("Please enter your first name: ")
-	lastName := getUserData("Please enter your last name: ")
-	birthdate := getUserData("Please enter your birthdate (MM/DD/YYYY): ")
+	userFirstName := getUserData("Please enter your first name: ")
+	userLastName := getUserData("Please enter your last name: ")
+	userBirthDate := getUserData("Please enter your userBirthDate (MM/DD/YYYY): ")
+
+	var appUser user
+
+	appUser = user{
+		firstName: userFirstName,
+		lastName:  userLastName,
+		birthDate: userBirthDate,
+		createdAt: time.Now(),
+	}
 
 	// ... do something awesome with the gathered data!
 
-	outputUserDetails(firstName, lastName, birthdate)
+	outputUserDetails(userFirstName, userLastName, userBirthDate)
 }
 
-func outputUserDetails(firstName, lastName, birthdate string) {
-	fmt.Println(firstName, lastName, birthdate)
+func outputUserDetails(firstName, lastName, userBirthDate string) {
+	fmt.Println(firstName, lastName, userBirthDate)
 }
 
 func getUserData(promptText string) string {

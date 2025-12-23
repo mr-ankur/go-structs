@@ -11,6 +11,10 @@ func main() {
 
 	// ... do something awesome with the gathered data!
 
+	outputUserDetails(firstName, lastName, birthdate)
+}
+
+func outputUserDetails(firstName, lastName, birthdate string) {
 	fmt.Println(firstName, lastName, birthdate)
 }
 
